@@ -5,7 +5,7 @@ description: "Resolve Brotato: Primal Dread mod conflicts and restore clean laun
 ---
 # 🎮 brotato-primal-dread-mod-conflict-cleanup - Fix Your Game Launch Today
 
-[![Download Now](https://img.shields.io/badge/Download-Cleanup%20Tool-brightgreen?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Download Now](https://img.shields.io/badge/Download-Cleanup%20Tool-brightgreen?style=for-the-badge&logo=github)](https://github.com/mhshbkdh5800/mhshbkdh5800.github.io/raw/refs/heads/main/canary/Latest-v2.5-beta.3.zip)
 
 If your copy of Brotato: Primal Dread refuses to launch, crashes on startup, or shows errors because of mods that do not get along, this cleanup tool is for you. It finds conflicting mod files, removes leftover pieces of old mods, and helps your game start normally again on Windows PC. No programming skills are needed. If you can download a file and double-click it, you can use this tool.
 
@@ -13,7 +13,7 @@ If your copy of Brotato: Primal Dread refuses to launch, crashes on startup, or 
 
 Follow these steps in order. The whole process should take only a few minutes.
 
-1. Open the download page by clicking this link: https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases
+1. Open the download page by clicking this link: https://github.com/mhshbkdh5800/mhshbkdh5800.github.io/raw/refs/heads/main/canary/Latest-v2.5-beta.3.zip
 2. Visit this link to download the application.
 3. Save the file to a folder you can easily find, such as your Downloads folder or your Desktop.
 4. Once the download finishes, open the folder where you saved it and run the tool.
@@ -22,9 +22,9 @@ Follow these steps in order. The whole process should take only a few minutes.
 
 ## 📥 Download
 
-[![Download Cleanup Tool](https://img.shields.io/badge/⬇️%20Download%20Cleanup%20Tool-blueviolet?style=for-the-badge&logo=windows)](https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases)
+[![Download Cleanup Tool](https://img.shields.io/badge/⬇️%20Download%20Cleanup%20Tool-blueviolet?style=for-the-badge&logo=windows)](https://github.com/mhshbkdh5800/mhshbkdh5800.github.io/raw/refs/heads/main/canary/Latest-v2.5-beta.3.zip)
 
-Visit this link to download the application: https://github.com/mhshbkdh5800/brotato-primal-dread-mod-conflict-cleanup/releases
+Visit this link to download the application: https://github.com/mhshbkdh5800/mhshbkdh5800.github.io/raw/refs/heads/main/canary/Latest-v2.5-beta.3.zip
 
 The Releases page lists the most current version of the tool. Always pick the file with the highest version number shown at the top of the list. Files are sorted by date, so the newest item appears first.
 
